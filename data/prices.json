@@ -72,7 +72,21 @@
       },
       "ounce": 1109.042,
       "source": "https://new2.moci.gov.kw/ar/gold/"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "16:58",
+      "updated_at": "2026-12-01 16:58",
+      "source_updated_at": "ديسمبر 1 2026 8:05 ص",
+      "prices": {
+        "24": 36.307,
+        "22": 33.312,
+        "21": 31.8,
+        "18": 27.257
+      },
+      "ounce": 1129.265,
+      "source": "https://new2.moci.gov.kw/ar/gold/"
     }
   ],
-  "last_updated": "2026-11-30 16:04"
+  "last_updated": "2026-12-01 16:58"
 }
