@@ -103,8 +103,8 @@
     },
     {
       "date": "2026-12-03",
-      "time": "13:07",
-      "updated_at": "2026-12-03 13:07",
+      "time": "13:14",
+      "updated_at": "2026-12-03 13:14",
       "source_updated_at": "ديسمبر 3 2026 8:05 ص",
       "prices": {
         "24": 36.114,
@@ -116,5 +116,5 @@
       "source": "https://new2.moci.gov.kw/ar/gold/"
     }
   ],
-  "last_updated": "2026-12-03 13:07"
+  "last_updated": "2026-12-03 13:14"
 }
