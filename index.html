@@ -34,7 +34,8 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:24px}a{col
 <footer>المصدر: <a href="https://new2.moci.gov.kw/ar/gold/" target="_blank" rel="noopener">وزارة التجارة والصناعة الكويتية</a> · تُحدّث البيانات آلياً يومياً عند نجاح جلب المصدر الرسمي.</footer>
 </main>
 <script>
-let rows=[];\ndocument.getElementById('karat').value='21';
+let rows=[];
+document.getElementById('karat').value='21';
 const fmt=n=>Number(n).toFixed(3);
 async function load(){try{const r=await fetch('./data/prices.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('missing');const d=await r.json();rows=Array.isArray(d.history)?d.history:[];const latest=rows.at(-1);if(!latest){document.getElementById('updated').textContent='لا توجد قراءة بعد';return}
 ['24','22','21','18'].forEach(k=>document.getElementById('p'+k).textContent=fmt(latest.prices[k]));document.getElementById('ounce').textContent=fmt(latest.ounce);document.getElementById('updated').textContent=(latest.updated_at||latest.date)+' · '+(latest.time||'');
